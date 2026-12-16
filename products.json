@@ -1,0 +1,294 @@
+{
+ "currency": "$",
+ "products": [
+  {
+   "id": "everyday-tee",
+   "name": "Everyday Tee",
+   "category": "Tees",
+   "price": 32,
+   "colors": [
+    [
+     "Bone",
+     "#e9e2d3"
+    ],
+    [
+     "Black",
+     "#1b1b1b"
+    ],
+    [
+     "Rust",
+     "#b4532a"
+    ]
+   ],
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL"
+   ],
+   "kind": "tee",
+   "blurb": "Midweight 6.5 oz cotton, boxy fit, pre-washed so it stays the size you bought.",
+   "details": [
+    "100% cotton",
+    "Boxy fit, true to size",
+    "Made in small runs"
+   ],
+   "payLink": "",
+   "soldOut": []
+  },
+  {
+   "id": "late-shift-hoodie",
+   "name": "Late Shift Hoodie",
+   "category": "Hoodies",
+   "price": 68,
+   "colors": [
+    [
+     "Charcoal",
+     "#3a3d40"
+    ],
+    [
+     "Forest",
+     "#2f4a3a"
+    ],
+    [
+     "Bone",
+     "#e9e2d3"
+    ]
+   ],
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL"
+   ],
+   "kind": "hoodie",
+   "blurb": "Heavy fleece hoodie with a double-layer hood and a deep front pocket.",
+   "details": [
+    "400 gsm brushed fleece",
+    "Relaxed fit",
+    "Embroidered chest mark"
+   ],
+   "payLink": "",
+   "soldOut": [
+    "XXL"
+   ]
+  },
+  {
+   "id": "first-light-cap",
+   "name": "First Light Cap",
+   "category": "Hats",
+   "price": 28,
+   "colors": [
+    [
+     "Sand",
+     "#c9b48a"
+    ],
+    [
+     "Black",
+     "#1b1b1b"
+    ]
+   ],
+   "sizes": [
+    "One size"
+   ],
+   "kind": "cap",
+   "blurb": "Six-panel unstructured cap with an adjustable strap.",
+   "details": [
+    "Washed cotton twill",
+    "Adjustable back strap"
+   ],
+   "payLink": "",
+   "soldOut": []
+  },
+  {
+   "id": "carry-all-tote",
+   "name": "Carry-All Tote",
+   "category": "Accessories",
+   "price": 22,
+   "colors": [
+    [
+     "Natural",
+     "#dcd2bb"
+    ],
+    [
+     "Black",
+     "#1b1b1b"
+    ]
+   ],
+   "sizes": [
+    "One size"
+   ],
+   "kind": "tote",
+   "blurb": "Heavy canvas tote that holds a week of groceries or a gym bag.",
+   "details": [
+    "12 oz canvas",
+    "Reinforced handles",
+    "Inner pocket"
+   ],
+   "payLink": "",
+   "soldOut": []
+  },
+  {
+   "id": "long-sleeve",
+   "name": "Slow Sunday Long Sleeve",
+   "category": "Tees",
+   "price": 42,
+   "colors": [
+    [
+     "Slate",
+     "#56636f"
+    ],
+    [
+     "Bone",
+     "#e9e2d3"
+    ]
+   ],
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL"
+   ],
+   "kind": "tee",
+   "blurb": "Soft long sleeve with ribbed cuffs for cooler mornings.",
+   "details": [
+    "Cotton jersey",
+    "Ribbed cuffs",
+    "Regular fit"
+   ],
+   "payLink": "",
+   "soldOut": []
+  },
+  {
+   "id": "studio-hoodie",
+   "name": "Studio Zip Hoodie",
+   "category": "Hoodies",
+   "price": 74,
+   "colors": [
+    [
+     "Black",
+     "#1b1b1b"
+    ],
+    [
+     "Rust",
+     "#b4532a"
+    ]
+   ],
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL"
+   ],
+   "kind": "hoodie",
+   "blurb": "Full-zip hoodie with metal zipper and side pockets.",
+   "details": [
+    "Brushed fleece",
+    "Metal zipper",
+    "Relaxed fit"
+   ],
+   "payLink": "",
+   "soldOut": []
+  }
+ ],
+ "site": {
+  "brand": "Quiet Hours Supply",
+  "email": "hello@quiethours.example",
+  "barText": "FREE SHIPPING OVER $75  \u00b7  SMALL-BATCH DROPS",
+  "accent": "#b4532a",
+  "freeShippingOver": 75,
+  "checkoutUrl": "",
+  "about": [
+   "Quiet Hours Supply started with a simple problem: good basics were either too thin to last or too loud to wear every day. So we made our own.",
+   "Each piece is made in a small run. When a style sells out, we use what we learned to make the next one better, instead of making more of the same."
+  ]
+ },
+ "drop": {
+  "label": "Next drop",
+  "date": "2027-01-15T18:00:00-06:00"
+ },
+ "sizeGuides": {
+  "Tees": {
+   "title": "Tee sizing (inches)",
+   "cols": [
+    "Size",
+    "Chest",
+    "Length"
+   ],
+   "rows": [
+    [
+     "S",
+     "38",
+     "27"
+    ],
+    [
+     "M",
+     "41",
+     "28"
+    ],
+    [
+     "L",
+     "44",
+     "29"
+    ],
+    [
+     "XL",
+     "47",
+     "30"
+    ]
+   ],
+   "note": "Measure a tee you like laying flat and compare. Between sizes, size up for a relaxed fit."
+  },
+  "Hoodies": {
+   "title": "Hoodie sizing (inches)",
+   "cols": [
+    "Size",
+    "Chest",
+    "Length"
+   ],
+   "rows": [
+    [
+     "S",
+     "42",
+     "26"
+    ],
+    [
+     "M",
+     "45",
+     "27"
+    ],
+    [
+     "L",
+     "48",
+     "28"
+    ],
+    [
+     "XL",
+     "51",
+     "29"
+    ],
+    [
+     "XXL",
+     "54",
+     "30"
+    ]
+   ],
+   "note": "Hoodies are cut relaxed. Size down if you want a closer fit."
+  },
+  "Hats": {
+   "title": "Cap sizing",
+   "cols": [
+    "Size",
+    "Fits head"
+   ],
+   "rows": [
+    [
+     "One size",
+     "21 to 24 in (adjustable strap)"
+    ]
+   ],
+   "note": ""
+  }
+ }
+}

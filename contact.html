@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Brand Name</title><link rel="stylesheet" href="styles.css"></head>
+<body data-email="" data-title="Contact">
+<div class="bar" id="bar"></div>
+<header class="top"><div class="wrap nav"><a class="logo" href="index.html">Brand Name</a><nav aria-label="Main"><ul><li><a href="index.html">Home</a></li><li><a href="shop.html">Shop</a></li><li><a href="about.html">Our story</a></li><li><a href="contact.html" class="on">Contact</a></li><li><a class="cartlink" href="cart.html">Cart (0)</a></li></ul></nav></div></header>
+<main>
+<div class="wrap" style="padding:48px 20px"><h1 style="margin:0 0 12px">Contact</h1>
+<p>Questions about sizing, orders or wholesale? Send us a note.</p>
+<form class="form" id="cf"><div class="fld"><label for="n">Name</label><input id="n" required></div>
+<div class="fld"><label for="m">Message</label><textarea id="m" rows="5" required></textarea></div>
+<button class="btn" type="submit">Send</button><p class="note" id="cmsg" aria-live="polite"></p></form></div>
+<script>document.getElementById('cf').addEventListener('submit',function(e){e.preventDefault();var em=document.body.getAttribute('data-email');if(!em){document.getElementById('cmsg').textContent='The shop has not set an email address yet.';return}var s=encodeURIComponent('Message from '+document.getElementById('n').value);var b=encodeURIComponent(document.getElementById('m').value);location.href='mailto:'+em+'?subject='+s+'&body='+b;});</script>
+</main>
+<footer><div class="wrap row"><span id="fText"></span><span><a href="contact.html">Contact</a> &nbsp; <a href="shop.html">Shop</a> &nbsp; <a href="cart.html">Cart</a></span></div></footer>
+<script src="shop.js"></script></body></html>
