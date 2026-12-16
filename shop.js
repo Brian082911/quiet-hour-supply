@@ -30,7 +30,7 @@
     s=s||{};
     return {brand:String(s.brand||'Our Brand'),email:/^[^\s@<>"']+@[^\s@<>"']+$/.test(String(s.email||''))?String(s.email):'',
       barText:String(s.barText||''),accent:hex(s.accent,'#b4532a'),freeShippingOver:Math.max(0,Number(s.freeShippingOver)||0),
-      checkoutUrl:safeUrl(s.checkoutUrl),about:(Array.isArray(s.about)?s.about:[]).map(String)};
+      checkoutUrl:safeUrl(s.checkoutUrl),about:(Array.isArray(s.about)?s.about:[]).map(String),footer:String(s.footer||'')};
   }
   var cached=null;
   function load(){
@@ -65,7 +65,7 @@
     document.body.setAttribute('data-email',s.email);
     document.documentElement.style.setProperty('--acc',s.accent);
     var t=document.body.getAttribute('data-title');document.title=t?t+' - '+s.brand:s.brand;
-    var f=$('fText');if(f)f.textContent='© '+new Date().getFullYear()+' '+s.brand+'. Sample store design.';
+    var f=$('fText');if(f)f.textContent=s.footer||('© '+new Date().getFullYear()+' '+s.brand);
     var ab=$('aboutBody');if(ab&&s.about.length){ab.textContent='';s.about.forEach(function(p){ab.appendChild(el('p','',p))})}
     var bar=$('bar');
     function tick(){
