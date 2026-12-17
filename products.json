@@ -211,11 +211,11 @@
  },
  "sizeGuides": {
   "Tees": {
-   "title": "Tee sizing (inches)",
+   "title": "Tee sizing (garment measurements, inches)",
    "cols": [
     "Size",
-    "Chest",
-    "Length"
+    "Garment chest",
+    "Garment length"
    ],
    "rows": [
     [
@@ -239,14 +239,14 @@
      "30"
     ]
    ],
-   "note": "Measure a tee you like laying flat and compare. Between sizes, size up for a relaxed fit."
+   "note": "Demo numbers, not from a real garment. Chest is measured across the garment laid flat, then doubled. Compare to a tee you already own."
   },
   "Hoodies": {
-   "title": "Hoodie sizing (inches)",
+   "title": "Hoodie sizing (garment measurements, inches)",
    "cols": [
     "Size",
-    "Chest",
-    "Length"
+    "Garment chest",
+    "Garment length"
    ],
    "rows": [
     [
@@ -275,7 +275,7 @@
      "30"
     ]
    ],
-   "note": "Hoodies are cut relaxed. Size down if you want a closer fit."
+   "note": "Demo numbers, not from a real garment. Chest is measured across the garment laid flat, then doubled. Hoodies are cut relaxed, so size down for a closer fit."
   },
   "Hats": {
    "title": "Cap sizing",
@@ -289,7 +289,7 @@
      "21 to 24 in (adjustable strap)"
     ]
    ],
-   "note": ""
+   "note": "Demo numbers. Adjustable strap fits most head sizes."
   }
  }
 }
