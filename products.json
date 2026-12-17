@@ -190,6 +190,339 @@
    ],
    "payLink": "",
    "soldOut": []
+  },
+  {
+   "id": "core-crewneck",
+   "name": "Core Crewneck",
+   "category": "Sweatshirts",
+   "price": 58,
+   "colors": [
+    [
+     "Heather Grey",
+     "#9a9a98"
+    ],
+    [
+     "Navy",
+     "#1f2a44"
+    ],
+    [
+     "Bone",
+     "#e9e2d3"
+    ]
+   ],
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL"
+   ],
+   "kind": "crew",
+   "blurb": "Classic crewneck sweatshirt in soft brushed fleece. Replace this text with your fabric and fit story.",
+   "details": [
+    "Brushed fleece",
+    "Ribbed cuffs and hem",
+    "Regular fit"
+   ],
+   "payLink": "",
+   "image": "",
+   "soldOut": []
+  },
+  {
+   "id": "weekend-joggers",
+   "name": "Weekend Joggers",
+   "category": "Bottoms",
+   "price": 62,
+   "colors": [
+    [
+     "Charcoal",
+     "#3a3d40"
+    ],
+    [
+     "Black",
+     "#1b1b1b"
+    ]
+   ],
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL"
+   ],
+   "kind": "pants",
+   "blurb": "Tapered joggers with an elastic waist and drawcord. Edit the details for your own cut.",
+   "details": [
+    "Mid-weight fleece",
+    "Side pockets",
+    "Tapered leg"
+   ],
+   "payLink": "",
+   "image": "",
+   "soldOut": [
+    "XL"
+   ]
+  },
+  {
+   "id": "everyday-shorts",
+   "name": "Everyday Shorts",
+   "category": "Bottoms",
+   "price": 44,
+   "colors": [
+    [
+     "Sand",
+     "#c9b48a"
+    ],
+    [
+     "Olive",
+     "#5a5f3a"
+    ],
+    [
+     "Black",
+     "#1b1b1b"
+    ]
+   ],
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL"
+   ],
+   "kind": "shorts",
+   "blurb": "Easy pull-on shorts for warm days. Swap in your own materials and inseam.",
+   "details": [
+    "Cotton twill",
+    "Elastic waist",
+    "7 inch inseam"
+   ],
+   "payLink": "",
+   "image": "",
+   "soldOut": []
+  },
+  {
+   "id": "ribbed-beanie",
+   "name": "Ribbed Beanie",
+   "category": "Hats",
+   "price": 24,
+   "colors": [
+    [
+     "Black",
+     "#1b1b1b"
+    ],
+    [
+     "Rust",
+     "#b4532a"
+    ],
+    [
+     "Cream",
+     "#efe6d2"
+    ]
+   ],
+   "sizes": [
+    "One size"
+   ],
+   "kind": "beanie",
+   "blurb": "Stretchy ribbed beanie with a cuff. Describe your yarn or fabric here.",
+   "details": [
+    "Rib knit",
+    "Cuffed",
+    "One size fits most"
+   ],
+   "payLink": "",
+   "image": "",
+   "soldOut": []
+  },
+  {
+   "id": "camp-cap",
+   "name": "Camp Cap",
+   "category": "Hats",
+   "price": 28,
+   "colors": [
+    [
+     "Forest",
+     "#2f4a3a"
+    ],
+    [
+     "Tan",
+     "#c9b48a"
+    ]
+   ],
+   "sizes": [
+    "One size"
+   ],
+   "kind": "cap",
+   "blurb": "Low-profile five-panel cap with a flat brim. Add your embroidery or label details.",
+   "details": [
+    "Cotton nylon blend",
+    "Adjustable strap",
+    "Flat brim"
+   ],
+   "payLink": "",
+   "image": "",
+   "soldOut": []
+  },
+  {
+   "id": "pocket-tee",
+   "name": "Pocket Tee",
+   "category": "Tees",
+   "price": 36,
+   "colors": [
+    [
+     "White",
+     "#f4f1ea"
+    ],
+    [
+     "Black",
+     "#1b1b1b"
+    ],
+    [
+     "Slate",
+     "#56636f"
+    ]
+   ],
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL"
+   ],
+   "kind": "tee",
+   "blurb": "A plain tee with a chest pocket. Customize the story of the fabric and fit.",
+   "details": [
+    "Midweight cotton",
+    "Chest pocket",
+    "Regular fit"
+   ],
+   "payLink": "",
+   "image": "",
+   "soldOut": []
+  },
+  {
+   "id": "oversized-tee",
+   "name": "Oversized Heavy Tee",
+   "category": "Tees",
+   "price": 38,
+   "colors": [
+    [
+     "Faded Black",
+     "#2b2b2b"
+    ],
+    [
+     "Washed Blue",
+     "#6c7d8c"
+    ]
+   ],
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL"
+   ],
+   "kind": "tee",
+   "blurb": "Drop-shoulder heavyweight tee with a roomy fit. Replace with your own copy.",
+   "details": [
+    "Heavyweight cotton",
+    "Drop shoulder",
+    "Oversized fit"
+   ],
+   "payLink": "",
+   "image": "",
+   "soldOut": []
+  },
+  {
+   "id": "lite-hoodie",
+   "name": "Lite Pullover Hoodie",
+   "category": "Hoodies",
+   "price": 54,
+   "colors": [
+    [
+     "Sage",
+     "#8a9a7b"
+    ],
+    [
+     "Bone",
+     "#e9e2d3"
+    ],
+    [
+     "Black",
+     "#1b1b1b"
+    ]
+   ],
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL"
+   ],
+   "kind": "hoodie",
+   "blurb": "A lighter hoodie for spring and fall. Edit the weight and features for your line.",
+   "details": [
+    "Lightweight French terry",
+    "Kangaroo pocket",
+    "Relaxed fit"
+   ],
+   "payLink": "",
+   "image": "",
+   "soldOut": []
+  },
+  {
+   "id": "mini-tote",
+   "name": "Mini Tote",
+   "category": "Accessories",
+   "price": 18,
+   "colors": [
+    [
+     "Natural",
+     "#dcd2bb"
+    ],
+    [
+     "Navy",
+     "#1f2a44"
+    ]
+   ],
+   "sizes": [
+    "One size"
+   ],
+   "kind": "tote",
+   "blurb": "Small canvas tote for everyday carry. Add your print or label details.",
+   "details": [
+    "10 oz canvas",
+    "Short handles",
+    "Fits a laptop"
+   ],
+   "payLink": "",
+   "image": "",
+   "soldOut": []
+  },
+  {
+   "id": "cord-cap",
+   "name": "Corduroy Cap",
+   "category": "Hats",
+   "price": 30,
+   "colors": [
+    [
+     "Brown",
+     "#6b4a2f"
+    ],
+    [
+     "Navy",
+     "#1f2a44"
+    ]
+   ],
+   "sizes": [
+    "One size"
+   ],
+   "kind": "cap",
+   "blurb": "Soft corduroy six-panel cap. Describe your fabric and fit.",
+   "details": [
+    "Corduroy",
+    "Adjustable strap",
+    "Curved brim"
+   ],
+   "payLink": "",
+   "image": "",
+   "soldOut": []
   }
  ],
  "site": {
@@ -290,6 +623,73 @@
     ]
    ],
    "note": "Demo numbers. Adjustable strap fits most head sizes."
+  },
+  "Sweatshirts": {
+   "title": "Sweatshirt sizing (garment measurements, inches)",
+   "cols": [
+    "Size",
+    "Garment chest",
+    "Garment length"
+   ],
+   "rows": [
+    [
+     "S",
+     "40",
+     "26"
+    ],
+    [
+     "M",
+     "43",
+     "27"
+    ],
+    [
+     "L",
+     "46",
+     "28"
+    ],
+    [
+     "XL",
+     "49",
+     "29"
+    ],
+    [
+     "XXL",
+     "52",
+     "30"
+    ]
+   ],
+   "note": "Demo numbers, not from a real garment. Chest is measured across the garment laid flat, then doubled."
+  },
+  "Bottoms": {
+   "title": "Bottoms sizing (garment measurements, inches)",
+   "cols": [
+    "Size",
+    "Waist (relaxed)",
+    "Inseam"
+   ],
+   "rows": [
+    [
+     "S",
+     "28",
+     "28"
+    ],
+    [
+     "M",
+     "31",
+     "29"
+    ],
+    [
+     "L",
+     "34",
+     "30"
+    ],
+    [
+     "XL",
+     "37",
+     "30"
+    ]
+   ],
+   "note": "Demo numbers, not from a real garment. Waist is measured across the waistband laid flat, then doubled."
   }
  }
 }

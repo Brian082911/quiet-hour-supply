@@ -5,6 +5,10 @@
     tee:'<path d="M70 30 L40 45 L12 82 L46 98 L60 82 L60 172 L140 172 L140 82 L154 98 L188 82 L160 45 L130 30 Q100 52 70 30 Z"/>',
     hoodie:'<path d="M72 28 Q100 6 128 28 L166 44 L192 156 L160 160 L146 100 L146 178 L54 178 L54 100 L40 160 L8 156 L34 44 Z"/><path d="M78 30 Q100 58 122 30" fill="none" stroke="#0004" stroke-width="3"/><rect x="72" y="130" width="56" height="30" rx="4" fill="#0002"/>',
     cap:'<path d="M32 128 Q30 58 100 54 Q170 58 168 128 Z"/><path d="M28 128 Q100 120 172 128 Q196 134 190 146 Q100 138 20 146 Q8 138 28 128 Z" fill="#0003"/>',
+    pants:'<path d="M60 20 L140 20 L150 186 L108 186 L100 84 L92 186 L50 186 Z"/><rect x="60" y="20" width="80" height="12" fill="#0003"/>',
+    shorts:'<path d="M58 30 L142 30 L154 124 L108 124 L100 80 L92 124 L46 124 Z"/><rect x="58" y="30" width="84" height="12" fill="#0003"/>',
+    beanie:'<path d="M46 124 Q40 44 100 40 Q160 44 154 124 Z"/><rect x="42" y="118" width="116" height="34" rx="4" fill="#0003"/>',
+    crew:'<path d="M70 30 Q100 46 130 30 L166 46 L192 156 L160 160 L146 100 L146 178 L54 178 L54 100 L40 160 L8 156 L34 46 Z"/><path d="M70 30 Q100 54 130 30" fill="none" stroke="#0004" stroke-width="4"/><rect x="54" y="168" width="92" height="10" fill="#0003"/>',
     tote:'<path d="M70 78 Q70 24 100 24 Q130 24 130 78" fill="none" stroke="currentColor" stroke-width="7"/><rect x="42" y="74" width="116" height="112" rx="3"/>'
   };
   function svgFor(kind,color){
