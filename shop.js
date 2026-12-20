@@ -121,7 +121,9 @@
       var g=el('div','igroup');
       var a=el('a','irow');a.href='shop.html?cat='+encodeURIComponent(c);a.appendChild(el('span','',c));a.appendChild(el('small','',cats[c].length+(cats[c].length===1?' item':' items')));g.appendChild(a);
       var ul=el('ul','ilist');
-      cats[c].forEach(function(p){var li=document.createElement('li');var l=el('a','',p.name);l.href='product.html?id='+encodeURIComponent(p.id);li.appendChild(l);li.appendChild(el('span','',money(d.cur,p.price)));ul.appendChild(li)});
+      cats[c].forEach(function(p){var li=document.createElement('li');var l=el('a','');l.href='product.html?id='+encodeURIComponent(p.id);
+        var im=el('span','ith');if(p.image){var i=document.createElement('img');i.alt='';i.loading='lazy';i.onerror=function(){i.remove();im.appendChild(svgFor(p.kind,p.colors[0][1]))};i.src=p.image;im.appendChild(i)}else im.appendChild(svgFor(p.kind,p.colors[0][1]));
+        l.appendChild(im);l.appendChild(el('span','inm',p.name));l.appendChild(el('span','ipr',money(d.cur,p.price)));li.appendChild(l);ul.appendChild(li)});
       g.appendChild(ul);ix.appendChild(g);
     });
   }
