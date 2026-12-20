@@ -116,8 +116,14 @@
   function home(d){
     var r=$('rail');r.textContent='';d.list.slice(0,10).forEach(function(p){r.appendChild(railItem(p,d.cur))});
     var ix=$('index');ix.textContent='';var cats={},order=[];
-    d.list.forEach(function(p){if(!cats[p.category]){cats[p.category]=0;order.push(p.category)}cats[p.category]++});
-    order.forEach(function(c){var a=el('a','irow');a.href='shop.html?cat='+encodeURIComponent(c);a.appendChild(el('span','',c));a.appendChild(el('small','',cats[c]+(cats[c]===1?' item':' items')));ix.appendChild(a)});
+    d.list.forEach(function(p){if(!cats[p.category]){cats[p.category]=[];order.push(p.category)}cats[p.category].push(p)});
+    order.forEach(function(c){
+      var g=el('div','igroup');
+      var a=el('a','irow');a.href='shop.html?cat='+encodeURIComponent(c);a.appendChild(el('span','',c));a.appendChild(el('small','',cats[c].length+(cats[c].length===1?' item':' items')));g.appendChild(a);
+      var ul=el('ul','ilist');
+      cats[c].forEach(function(p){var li=document.createElement('li');var l=el('a','',p.name);l.href='product.html?id='+encodeURIComponent(p.id);li.appendChild(l);li.appendChild(el('span','',money(d.cur,p.price)));ul.appendChild(li)});
+      g.appendChild(ul);ix.appendChild(g);
+    });
   }
   function shop(d){
     var all=d.list;
