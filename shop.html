@@ -1,16 +1,17 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Brand Name</title><link rel="stylesheet" href="styles.css"></head>
+<title>Brand Name</title><link rel="preload" href="syne.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="styles.css"></head>
 <body data-email="" data-title="Shop">
 <div class="bar" id="bar"></div>
-<header class="top"><div class="wrap nav"><a class="logo" href="index.html">Brand Name</a><nav aria-label="Main"><ul><li><a href="index.html">Home</a></li><li><a href="shop.html" class="on">Shop</a></li><li><a href="about.html">Our story</a></li><li><a href="contact.html">Contact</a></li><li><a class="cartlink" href="cart.html">Cart (0)</a></li></ul></nav></div></header>
+<header class="top"><div class="wrap nav"><a class="logo" href="index.html">Brand Name</a><nav aria-label="Main"><ul><li><a href="index.html">Home</a></li><li><a href="shop.html" class="on" aria-current="page">Shop</a></li><li><a href="about.html">Our story</a></li><li><a href="contact.html">Contact</a></li><li><a class="cartlink" href="cart.html">Cart (0)</a></li></ul></nav></div></header>
 <main>
-<div class="wrap" style="padding-top:32px"><h2>Shop all</h2>
+<div class="shophead"><h1>Shop</h1>
 <div class="shopbar">
 <div class="fld"><label for="q">Search</label><input id="q" type="search" placeholder="Search products"></div>
 <div class="fld"><label for="cat">Category</label><select id="cat"><option value="">All</option></select></div>
 <div class="fld"><label for="sort">Sort</label><select id="sort"><option value="name">Name</option><option value="low">Price: low to high</option><option value="high">Price: high to low</option></select></div></div>
-<p class="status" id="count" aria-live="polite">Loading...</p><div class="grid" id="grid"></div></div>
+<p class="status" id="count" aria-live="polite">Loading...</p></div>
+<div class="wrap" style="padding-bottom:72px"><div class="grid" id="grid"></div></div>
 </main>
-<footer><div class="wrap row"><span id="fText"></span><span><a href="contact.html">Contact</a> &nbsp; <a href="shop.html">Shop</a> &nbsp; <a href="cart.html">Cart</a></span></div></footer>
+<footer><div class="bigmark" aria-hidden="true">Brand Name</div><div class="row"><span id="fText"></span><span><a href="contact.html">Contact</a> &nbsp; <a href="shop.html">Shop</a> &nbsp; <a href="cart.html">Cart</a></span></div></footer>
 <script src="shop.js"></script></body></html>

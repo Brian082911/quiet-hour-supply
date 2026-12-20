@@ -529,14 +529,16 @@
   "brand": "Quiet Hours Supply",
   "email": "brian082911@gmail.com",
   "barText": "FREE SHIPPING OVER $75  \u00b7  SMALL-BATCH DROPS",
-  "accent": "#b4532a",
+  "accent": "#2f3df5",
   "freeShippingOver": 75,
   "checkoutUrl": "",
   "about": [
    "Quiet Hours Supply started with a simple problem: good basics were either too thin to last or too loud to wear every day. So we made our own.",
    "Each piece is made in a small run. When a style sells out, we use what we learned to make the next one better, instead of making more of the same."
   ],
-  "footer": "Demo store by Brian Zhang. Want one for your brand? Email brian082911@gmail.com"
+  "footer": "Demo store by Brian Zhang. Want one for your brand? Email brian082911@gmail.com",
+  "heroTitle": "Clothes for the slow part of the day.",
+  "heroText": "Heavyweight basics made in small runs, so they last and nobody else is wearing yours."
  },
  "drop": {
   "label": "Next drop",

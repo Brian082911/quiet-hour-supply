@@ -1,20 +1,18 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Brand Name</title><link rel="stylesheet" href="styles.css"></head>
+<title>Brand Name</title><link rel="preload" href="syne.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="styles.css"></head>
 <body data-email="" data-title="">
 <div class="bar" id="bar"></div>
-<header class="top"><div class="wrap nav"><a class="logo" href="index.html">Brand Name</a><nav aria-label="Main"><ul><li><a href="index.html" class="on">Home</a></li><li><a href="shop.html">Shop</a></li><li><a href="about.html">Our story</a></li><li><a href="contact.html">Contact</a></li><li><a class="cartlink" href="cart.html">Cart (0)</a></li></ul></nav></div></header>
+<header class="top"><div class="wrap nav"><a class="logo" href="index.html">Brand Name</a><nav aria-label="Main"><ul><li><a href="index.html" class="on" aria-current="page">Home</a></li><li><a href="shop.html">Shop</a></li><li><a href="about.html">Our story</a></li><li><a href="contact.html">Contact</a></li><li><a class="cartlink" href="cart.html">Cart (0)</a></li></ul></nav></div></header>
 <main>
-<div class="wrap hero"><div><p class="eyebrow">New drop</p>
-<h1>Clothes for the slow part of the day.</h1>
-<p>Heavyweight basics made in small runs, so you get pieces that last and never see them on everyone else.</p>
-<p><a class="btn" href="shop.html">Shop the drop</a> &nbsp; <a class="btn alt" href="about.html">Our story</a></p></div>
-<div class="heroart" id="heroArt"></div></div>
-<section class="wrap"><h2>Featured</h2><div class="grid" id="featured" aria-live="polite">Loading...</div></section>
-<section class="wrap"><div class="values">
-<div><h3>Small runs</h3><p>We make a limited number of each piece, so styles sell out and come back better.</p></div>
-<div><h3>Built to last</h3><p>Midweight to heavyweight fabrics, pre-washed so the fit stays true.</p></div>
-<div><h3>Easy returns</h3><p>Wrong size? Tell us within 30 days and we will sort it out.</p></div></div></section>
+<section class="hero"><h1 id="heroTitle">Clothes for the slow part of the day.</h1>
+<div class="lede"><p id="heroText">Heavyweight basics made in small runs.</p><a class="btn" href="shop.html">Shop everything</a></div></section>
+<div class="rail"><div class="railscroll" id="rail" role="list" aria-label="Clothes on the rack, scroll sideways">Loading...</div></div>
+<p class="railhint">Scroll sideways to see the whole rack.</p>
+<section class="manifesto"><p class="big" id="manifesto">Add your brand story in products.json.</p><p class="small" id="manifestoSmall"></p></section>
+<nav class="index" id="index" aria-label="Shop by category"></nav>
+<section class="dropband" id="dropBand" hidden><div class="lbl" id="dropLbl">Next drop</div>
+<div class="digits" aria-live="off"><span id="dDays">0<small>days</small></span><span id="dHrs">00<small>hours</small></span><span id="dMin">00<small>minutes</small></span></div></section>
 </main>
-<footer><div class="wrap row"><span id="fText"></span><span><a href="contact.html">Contact</a> &nbsp; <a href="shop.html">Shop</a> &nbsp; <a href="cart.html">Cart</a></span></div></footer>
+<footer><div class="bigmark" aria-hidden="true">Brand Name</div><div class="row"><span id="fText"></span><span><a href="contact.html">Contact</a> &nbsp; <a href="shop.html">Shop</a> &nbsp; <a href="cart.html">Cart</a></span></div></footer>
 <script src="shop.js"></script></body></html>
